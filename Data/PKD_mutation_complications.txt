@@ -1,0 +1,7 @@
+	PKD1-PT	PKD1-NT	PKD2	Other
+Age.hyp.diag	33	32	48.5	26
+Age.hyp.diag_IQR1	25	27	39	20
+Age.hyp.diag_IQR2	42	44	58	35.5
+Age.urol.diag	31	31.5	55	30
+Age.urol.diag_IQR1	20	21	48.5	21
+Age.urol.diag_IQR2	42	40	63	44
